@@ -1,0 +1,17 @@
+Data Engineer II at Bayer | Statistics-Trained | Python, SQL, BigQuery, dbt, Airflow, AWS
+
+Combining a statistics background with hands-on engineering to turn ambiguous problems into reliable analytics, six years of delivering across statistics, ML, and data engineering, for stakeholders ranging from engineers to global leadership.
+
+ 
+
+A few things I've worked on:
+
+ 
+
+Led development of a Python Dash application that replaced a legacy reporting system across 62 cost centers and 362 users globally, saving ~$300K/year while improving data reliability.
+
+Traced a ~$1M cost discrepancy across countries and cost centers to a flawed conversion metric, using a Power BI report I built to surface the issue and correct budget reporting.
+
+Built a binary classification model (XGBoost, KNN) at 91% accuracy on 100,000+ protein sequences, visualized in Power BI to support real nomination decisions for a global Biologics team.
+
+Automated BigQuery/dbt pipelines with CI/CD via GitHub Actions, and built a retrieval-augmented QA system using LlamaIndex and Gemini as an early exploration into applied GenAI.
